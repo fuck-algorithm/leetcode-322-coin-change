@@ -9,18 +9,20 @@ lerna-debug.log*
 
 # Dependencies
 node_modules
+.pnpm-store
 
 # Build output
 dist
 dist-ssr
 build
 *.local
+out
 
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
+!.vscode/settings.json
 .idea
-.DS_Store
 *.suo
 *.ntvs*
 *.njsproj
@@ -30,26 +32,43 @@ build
 # OS files
 .DS_Store
 Thumbs.db
+*.swp
+*~
 
 # Environment files
 .env
 .env.local
 .env.*.local
+.env.development
+.env.production
 
 # Test coverage
 coverage
+*.lcov
 
 # Cache
 .cache
 *.tsbuildinfo
+.eslintcache
+.stylelintcache
 
 # Playwright
 playwright-report
 test-results
+playwright/.cache
 
 # Backup files
 *.bak
+*.backup
+*.orig
 
+# Temporary files
+tmp
+temp
+*.tmp
+
+# Debug
+.debug
 
 # Nested git repositories
 leetcode-139-word-break/
