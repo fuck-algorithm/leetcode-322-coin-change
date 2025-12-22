@@ -38,6 +38,8 @@ export interface AlgorithmStep {
   isCompleted?: boolean;         // 是否完成
   result?: number;               // 结果
   state?: Record<string, unknown>; // 算法状态快照
+  codeLineNumber?: number;       // 对应的代码行号（用于代码高亮）
+  variables?: Record<string, string | number | boolean | null | undefined>; // 当前变量状态
 }
 
 // 调用栈项接口

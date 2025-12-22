@@ -1,0 +1,133 @@
+.code-viewer {
+  display: flex;
+  flex-direction: column;
+  background: #1e1e1e;
+  border-radius: 8px;
+  overflow: hidden;
+  height: 100%;
+  font-family: 'Fira Code', 'Consolas', 'Monaco', monospace;
+}
+
+.code-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: #252526;
+  border-bottom: 1px solid #3c3c3c;
+}
+
+.language-tabs {
+  display: flex;
+  gap: 4px;
+}
+
+.language-tab {
+  padding: 4px 12px;
+  background: transparent;
+  border: none;
+  color: #858585;
+  font-size: 12px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.language-tab:hover {
+  background: #3c3c3c;
+  color: #cccccc;
+}
+
+.language-tab.active {
+  background: #0e639c;
+  color: white;
+}
+
+.code-content {
+  display: flex;
+  flex: 1;
+  overflow: auto;
+}
+
+.line-numbers {
+  display: flex;
+  flex-direction: column;
+  padding: 12px 0;
+  background: #1e1e1e;
+  border-right: 1px solid #3c3c3c;
+  user-select: none;
+  min-width: 40px;
+}
+
+.line-number {
+  padding: 0 12px;
+  text-align: right;
+  color: #858585;
+  font-size: 13px;
+  line-height: 1.5;
+  height: 19.5px;
+}
+
+.line-number.highlighted {
+  background: rgba(255, 255, 0, 0.1);
+  color: #ffd700;
+}
+
+.code-lines {
+  flex: 1;
+  padding: 12px 0;
+  overflow-x: auto;
+}
+
+.code-line {
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  min-height: 19.5px;
+  line-height: 1.5;
+  white-space: pre;
+}
+
+.code-line.highlighted {
+  background: rgba(255, 255, 0, 0.15);
+  border-left: 3px solid #ffd700;
+  padding-left: 9px;
+}
+
+.code-line pre {
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+}
+
+.variable-annotation {
+  margin-left: 20px;
+  color: #6a9955;
+  font-style: italic;
+  font-size: 12px;
+  white-space: nowrap;
+  opacity: 0.9;
+}
+
+/* 自定义滚动条 */
+.code-content::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+.code-content::-webkit-scrollbar-track {
+  background: #1e1e1e;
+}
+
+.code-content::-webkit-scrollbar-thumb {
+  background: #424242;
+  border-radius: 5px;
+}
+
+.code-content::-webkit-scrollbar-thumb:hover {
+  background: #4f4f4f;
+}
+
+.code-content::-webkit-scrollbar-corner {
+  background: #1e1e1e;
+}

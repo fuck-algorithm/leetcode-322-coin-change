@@ -1,0 +1,103 @@
+.wechat-float-container {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 999;
+}
+
+.wechat-float-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #07c160 0%, #06ad56 100%);
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(7, 193, 96, 0.4);
+  transition: all 0.3s ease;
+}
+
+.wechat-float-button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(7, 193, 96, 0.5);
+}
+
+.wechat-icon {
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wechat-text {
+  color: white;
+  font-size: 10px;
+  margin-top: 2px;
+  font-weight: 500;
+}
+
+.qrcode-popup {
+  position: absolute;
+  right: 70px;
+  bottom: 0;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  padding: 16px;
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.qrcode-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.qrcode-image {
+  width: 180px;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+}
+
+.qrcode-tip {
+  margin-top: 12px;
+  text-align: center;
+}
+
+.qrcode-tip p {
+  margin: 4px 0;
+  font-size: 13px;
+  color: #374151;
+}
+
+.qrcode-tip strong {
+  color: #07c160;
+  font-weight: 600;
+}
+
+/* 添加小三角指向悬浮球 */
+.qrcode-popup::after {
+  content: '';
+  position: absolute;
+  right: -8px;
+  bottom: 20px;
+  width: 0;
+  height: 0;
+  border-top: 8px solid transparent;
+  border-bottom: 8px solid transparent;
+  border-left: 8px solid white;
+}
