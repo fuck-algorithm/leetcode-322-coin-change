@@ -28,13 +28,16 @@ export type PlaybackState = 'playing' | 'paused' | 'stopped';
 export interface AlgorithmStep {
   id: number;                    // 步骤ID
   description: string;           // 步骤描述
-  currentAmount: number;         // 当前处理的金额
+  currentAmount?: number;        // 当前处理的金额
   dpTable?: number[];            // DP表状态
   callStack?: CallStackItem[];   // 调用栈
   memo?: Record<number, number>; // 记忆化表
   coinsUsed?: number[];          // 使用的硬币
   exploredPaths?: number[][];    // 探索的路径
   isOptimal?: boolean;           // 是否是最优解
+  isCompleted?: boolean;         // 是否完成
+  result?: number;               // 结果
+  state?: Record<string, unknown>; // 算法状态快照
 }
 
 // 调用栈项接口

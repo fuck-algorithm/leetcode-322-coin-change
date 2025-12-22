@@ -1,10 +1,12 @@
 import { configureStore } from '@reduxjs/toolkit';
 import coinChangeReducer from './coinChangeSlice';
+import { algorithmReducer } from './slices/algorithmSlice';
 
 // 创建Redux store
 export const store = configureStore({
   reducer: {
-    coinChange: coinChangeReducer
+    coinChange: coinChangeReducer,
+    algorithm: algorithmReducer
   }
 });
 
