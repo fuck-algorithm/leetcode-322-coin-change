@@ -1,0 +1,273 @@
+.algorithm-execution-details {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.algorithm-execution-details.empty {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
+  color: #666;
+  font-style: italic;
+}
+
+.algorithm-execution-details h3 {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.algorithm-execution-details h4 {
+  font-size: 1.1rem;
+  color: #444;
+  margin-top: 24px;
+  margin-bottom: 16px;
+}
+
+/* 执行阶段时间轴样式 */
+.execution-timeline {
+  margin-bottom: 24px;
+}
+
+.timeline-bar {
+  display: flex;
+  height: 36px;
+  background-color: #f9f9f9;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.timeline-segment {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  position: relative;
+  min-width: 30px;
+  transition: transform 0.2s;
+  cursor: default;
+}
+
+.timeline-segment:hover {
+  transform: scaleY(1.05);
+}
+
+.timeline-segment .phase-label {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding: 0 8px;
+}
+
+.phase-0 {
+  background-color: #58508d;
+}
+
+.phase-1 {
+  background-color: #bc5090;
+}
+
+.phase-2 {
+  background-color: #ff6361;
+}
+
+.timeline-labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 12px;
+  padding: 0 6px;
+}
+
+.timeline-label, .distribution-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.color-marker {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+}
+
+.color-marker.phase-0 {
+  background-color: #58508d;
+}
+
+.color-marker.phase-1 {
+  background-color: #bc5090;
+}
+
+.color-marker.phase-2 {
+  background-color: #ff6361;
+}
+
+.step-count, .percentage {
+  color: #666;
+  font-size: 13px;
+}
+
+/* 关键指标样式 */
+.key-metrics {
+  margin-bottom: 24px;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.metric-item {
+  padding: 16px;
+  background-color: #f9f9f9;
+  border-radius: 6px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.metric-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.metric-label {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+.metric-value {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* 步骤分布样式 */
+.step-distribution {
+  margin-bottom: 24px;
+}
+
+.distribution-bar {
+  display: flex;
+  height: 36px;
+  background-color: #f9f9f9;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.distribution-segment {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 13px;
+  font-weight: 500;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  position: relative;
+  min-width: 30px;
+  transition: transform 0.2s;
+  cursor: default;
+}
+
+.distribution-segment:hover {
+  transform: scaleY(1.05);
+}
+
+.distribution-segment span {
+  padding: 0 8px;
+}
+
+.dist-0 {
+  background-color: #003f5c;
+}
+
+.dist-1 {
+  background-color: #2f4b7c;
+}
+
+.dist-2 {
+  background-color: #665191;
+}
+
+.dist-3 {
+  background-color: #a05195;
+}
+
+.dist-4 {
+  background-color: #d45087;
+}
+
+.dist-5 {
+  background-color: #f95d6a;
+}
+
+.color-marker.dist-0 {
+  background-color: #003f5c;
+}
+
+.color-marker.dist-1 {
+  background-color: #2f4b7c;
+}
+
+.color-marker.dist-2 {
+  background-color: #665191;
+}
+
+.color-marker.dist-3 {
+  background-color: #a05195;
+}
+
+.color-marker.dist-4 {
+  background-color: #d45087;
+}
+
+.color-marker.dist-5 {
+  background-color: #f95d6a;
+}
+
+.distribution-labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 12px;
+  padding: 0 6px;
+}
+
+/* 执行总结样式 */
+.execution-summary {
+  border-top: 1px solid #eee;
+  padding-top: 16px;
+}
+
+.execution-summary p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* 响应式调整 */
+@media screen and (max-width: 768px) {
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .timeline-labels,
+  .distribution-labels {
+    flex-direction: column;
+    gap: 8px;
+  }
+} 
