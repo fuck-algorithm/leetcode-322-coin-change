@@ -17,7 +17,8 @@ concurrency:
 
 jobs:
   build-and-deploy:
-    runs-on: ubuntu-latest
+    # Playwright 1.52 支持 22.04/24.04；ubuntu-latest 已迁到 26.04，会拒绝安装浏览器。
+    runs-on: ubuntu-22.04
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
