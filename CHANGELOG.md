@@ -4,6 +4,14 @@
 
 ## [未发布]
 
+### 重构（2026-12-15）
+
+- 采用 leetcode-skills 脚手架架构重建：`App.tsx` + `components/` + `features/` + `services/` + `tests/`
+- 四种解法全部改为真实代码轨迹：DP（含依赖/候选/写回/choice）、记忆化搜索（真实调用栈与缓存命中）、贪心（显式展示非最优）、回溯枚举（path 撤销与 best 副本）
+- 新增 `CanvasNode.kind: 'value-slot'` 变量取值卡片、自适应铺满画布的 `createLayout`
+- 新增 38 条 Playwright 用例、144 条单元测试、覆盖率 98% 行 / 87% 分支
+- 双语 README、题目描述/算法思路双弹窗、GitHub Pages 部署门禁
+
 ### 添加
 
 - 全新的项目文档结构，包括设计文档、实施计划和贡献指南
