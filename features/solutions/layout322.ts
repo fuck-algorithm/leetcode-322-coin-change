@@ -18,7 +18,7 @@ export const WORLD = {
   coinRadius: 22,
   cellRadius: 26,
   queueX: 84,
-  queueY: 424,
+  queueY: 388,
   resultX: 960,
   resultY: 196,
   stackX: 796,

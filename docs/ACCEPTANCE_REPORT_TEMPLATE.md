@@ -4,7 +4,7 @@
 
 - 题目：LeetCode 322. 零钱兑换
 - 仓库：https://github.com/fuck-algorithm/leetcode-322-coin-change
-- 提交：$(git rev-parse --short HEAD)（提交前占位）
+- 提交：`e095d7c` / `3d4fd8d`；首个发布 run 49405275165 因 runner OS 失败，修复后 run 49405656684 成功
 - 日期：2026-12-15
 
 ## 证据采集状态（准备阶段，不是最终结论）
@@ -18,6 +18,7 @@
 | B2/B3 Playwright | 已通过 | 工作区（Chromium 1169 + Playwright 1.52） | `npm run test:e2e` | 38 passed / 0 failed | `/tmp/322-e2e-final.log` |
 | AC-024 GitHub 元数据 | 已通过 | 远端仓库 | `npm run qa:repo` | PASS | gh repo view 输出 |
 | 教学/几何证据 | 已通过 | 工作区 | 见 `ANIMATION_SPEC.md` 第 14/20/23 节 | 见各节 | 本文件与 spec |
+| 线上部署与行为 | 已通过 | `3d4fd8d` | `gh run watch 49405656684 --exit-status`；Playwright 打开线上 URL | 部署 exit 0；线上：双语、双弹窗、四解法切换、缩放、快捷键、area=0.809、无 4xx/pageerror | run 49405656684；https://fuck-algorithm.github.io/leetcode-322-coin-change/ |
 
 - 验证未启动记录未执行；已启动但非零退出记录已失败，环境归因另列，不能用未执行覆盖失败。不能据此推断产品已通过或一定存在算法缺陷。
 - 证据只对记录版本与范围有效；相关改动后标失效并新增本版本待复验项，保留历史结果/日志，不借用旧版本截图冒充当前证据。
